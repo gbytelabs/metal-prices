@@ -9,17 +9,17 @@
    "series": [
     {
      "code": "TP.ALTINPIYASA.KAP02",
-     "date": "2026-12-08",
-     "gap_pct": 0.28,
+     "date": "2026-12-09",
+     "gap_pct": 0.44,
      "limit_pct": 3.0,
      "metal": "gold",
-     "try_per_gram": 6227.0,
+     "try_per_gram": 6235.0,
      "within_limit": true
     },
     {
      "code": "TP.GUMUSPIYASA.KAP05",
      "date": "2026-12-08",
-     "gap_pct": 0.03,
+     "gap_pct": 0.88,
      "limit_pct": 5.0,
      "metal": "silver",
      "try_per_gram": 75.0,
@@ -30,25 +30,25 @@
   },
   "fx": {
    "limit_pct": 2.0,
-   "max_gap_pct": 1.08,
+   "max_gap_pct": 1.44,
    "referee": "open.er-api.com"
   },
   "metal": {
    "gold": {
-    "gap_pct": 0.41,
+    "gap_pct": 1.36,
     "limit_pct": 2.0,
     "referee": "gold-api.com"
    },
    "silver": {
-    "gap_pct": 0.95,
+    "gap_pct": 3.75,
     "limit_pct": 4.0,
     "referee": "gold-api.com"
    }
   }
  },
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "evds_checked": true,
- "generated_at": "2026-12-08T19:36:16Z",
+ "generated_at": "2026-12-09T22:32:00Z",
  "not_published": {
   "IRR": "excluded: FX sources disagree (about 12 % on 2026-11-16)",
   "SDG": "excluded: FX sources disagree (about 28 % on 2026-11-16)",
@@ -56,212 +56,212 @@
  },
  "prices": {
   "AED": {
-   "gold": 446.76185,
-   "silver": 5.3980303
+   "gold": 446.43212,
+   "silver": 5.3465754
   },
   "AFN": {
-   "gold": 8032.9949,
-   "silver": 97.059206
+   "gold": 8029.8766,
+   "silver": 96.167679
   },
   "ALL": {
-   "gold": 10045.266,
-   "silver": 121.37261
+   "gold": 10026.074,
+   "silver": 120.0746
   },
   "AUD": {
-   "gold": 184.93479,
-   "silver": 2.2344871
+   "gold": 184.67431,
+   "silver": 2.2117027
   },
   "AZN": {
-   "gold": 206.80578,
-   "silver": 2.4987449
+   "gold": 206.74453,
+   "silver": 2.4760208
   },
   "BAM": {
-   "gold": 219.16391,
-   "silver": 2.6480628
+   "gold": 218.77513,
+   "silver": 2.6201021
   },
   "BDT": {
-   "gold": 15183.645,
-   "silver": 183.45742
+   "gold": 15126.181,
+   "silver": 181.15468
   },
   "BHD": {
-   "gold": 45.740628,
-   "silver": 0.55266424
+   "gold": 45.706869,
+   "silver": 0.54739615
   },
   "BND": {
-   "gold": 157.30785,
-   "silver": 1.9006827
+   "gold": 157.2862,
+   "silver": 1.8836963
   },
   "CAD": {
-   "gold": 173.37556,
-   "silver": 2.094822
+   "gold": 173.3002,
+   "silver": 2.0754837
   },
   "CHF": {
-   "gold": 103.91519,
-   "silver": 1.2555623
+   "gold": 103.97152,
+   "silver": 1.2451873
   },
   "CNY": {
-   "gold": 811.68725,
-   "silver": 9.8072663
+   "gold": 811.37981,
+   "silver": 9.7172742
   },
   "DKK": {
-   "gold": 837.48165,
-   "silver": 10.118929
+   "gold": 836.0403,
+   "silver": 10.012614
   },
   "DZD": {
-   "gold": 16855.6,
-   "silver": 203.65893
+   "gold": 16835.683,
+   "silver": 201.62807
   },
   "EGP": {
-   "gold": 6583.3829,
-   "silver": 79.54417
+   "gold": 6573.307,
+   "silver": 78.723461
   },
   "EUR": {
-   "gold": 112.05673,
-   "silver": 1.353933
+   "gold": 111.85795,
+   "silver": 1.3396369
   },
   "GBP": {
-   "gold": 93.535841,
-   "silver": 1.1301531
+   "gold": 93.331872,
+   "silver": 1.1177643
   },
   "IDR": {
-   "gold": 2237478.4,
-   "silver": 27034.485
+   "gold": 2232426.9,
+   "silver": 26736.066
   },
   "INR": {
-   "gold": 11259.725,
-   "silver": 136.0464
+   "gold": 11249.527,
+   "silver": 134.72697
   },
   "IQD": {
-   "gold": 184425.07,
-   "silver": 2228.3284
+   "gold": 183914.85,
+   "silver": 2202.6073
   },
   "JOD": {
-   "gold": 86.250279,
-   "silver": 1.0421248
+   "gold": 86.186623,
+   "silver": 1.0321911
   },
   "JPY": {
-   "gold": 19531.209,
-   "silver": 235.98716
+   "gold": 19606.597,
+   "silver": 234.81318
   },
   "KES": {
-   "gold": 15828.333,
-   "silver": 191.2469
+   "gold": 15813.634,
+   "silver": 189.38778
   },
   "KGS": {
-   "gold": 10639.549,
-   "silver": 128.55307
+   "gold": 10631.843,
+   "silver": 127.32944
   },
   "KRW": {
-   "gold": 160689.45,
-   "silver": 1941.5412
+   "gold": 160617.24,
+   "silver": 1923.5896
   },
   "KWD": {
-   "gold": 38.014322,
-   "silver": 0.45931062
+   "gold": 38.07316,
+   "silver": 0.45597306
   },
   "KZT": {
-   "gold": 56505.392,
-   "silver": 682.73023
+   "gold": 56953.594,
+   "silver": 682.08955
   },
   "LBP": {
-   "gold": 10830338.0,
-   "silver": 130858.3
+   "gold": 10868238.0,
+   "silver": 130160.56
   },
   "LYD": {
-   "gold": 791.25466,
-   "silver": 9.5603881
+   "gold": 788.27303,
+   "silver": 9.4405421
   },
   "MAD": {
-   "gold": 1236.693,
-   "silver": 14.942427
+   "gold": 1231.8579,
+   "silver": 14.753018
   },
   "MKD": {
-   "gold": 6900.7444,
-   "silver": 83.378712
+   "gold": 6886.3857,
+   "silver": 82.472964
   },
   "MYR": {
-   "gold": 503.84713,
-   "silver": 6.0877671
+   "gold": 502.438,
+   "silver": 6.0173149
   },
   "NGN": {
-   "gold": 164796.63,
-   "silver": 1991.1665
+   "gold": 166663.89,
+   "silver": 1996.0058
   },
   "NOK": {
-   "gold": 1201.8516,
-   "silver": 14.521453
+   "gold": 1198.3042,
+   "silver": 14.351171
   },
   "OMR": {
-   "gold": 46.809805,
-   "silver": 0.56558265
+   "gold": 46.771654,
+   "silver": 0.56014826
   },
   "PKR": {
-   "gold": 33598.469,
-   "silver": 405.95579
+   "gold": 33510.366,
+   "silver": 401.32797
   },
   "QAR": {
-   "gold": 442.8082,
-   "silver": 5.3502602
+   "gold": 442.48139,
+   "silver": 5.2992606
   },
   "RUB": {
-   "gold": 10154.171,
-   "silver": 122.68846
+   "gold": 10045.565,
+   "silver": 120.30803
   },
   "SAR": {
-   "gold": 456.18977,
-   "silver": 5.5119438
+   "gold": 455.85308,
+   "silver": 5.459403
   },
   "SEK": {
-   "gold": 1258.4162,
-   "silver": 15.204899
+   "gold": 1258.2251,
+   "silver": 15.068798
   },
   "SGD": {
-   "gold": 157.30785,
-   "silver": 1.9006827
+   "gold": 157.2862,
+   "silver": 1.8836963
   },
   "SOS": {
-   "gold": 69480.746,
-   "silver": 839.50582
+   "gold": 69196.664,
+   "silver": 828.71542
   },
   "TJS": {
-   "gold": 1128.0145,
-   "silver": 13.629312
+   "gold": 1124.4625,
+   "silver": 13.466826
   },
   "TMT": {
-   "gold": 425.40675,
-   "silver": 5.1400058
+   "gold": 426.54727,
+   "silver": 5.1084298
   },
   "TND": {
-   "gold": 373.59642,
-   "silver": 4.5140041
+   "gold": 373.40449,
+   "silver": 4.4719794
   },
   "TRY": {
-   "gold": 6209.294,
-   "silver": 75.024216
+   "gold": 6207.4433,
+   "silver": 74.341792
   },
   "TZS": {
-   "gold": 326227.61,
-   "silver": 3941.6673
+   "gold": 326857.47,
+   "silver": 3914.5214
   },
   "USD": {
-   "gold": 121.65061,
-   "silver": 1.4698517
+   "gold": 121.56082,
+   "silver": 1.4558408
   },
   "UZS": {
-   "gold": 1469263.9,
-   "silver": 17752.481
+   "gold": 1469969.4,
+   "silver": 17604.697
   },
   "XOF": {
-   "gold": 73504.395,
-   "silver": 888.12183
+   "gold": 73374.005,
+   "silver": 878.74423
   },
   "YER": {
-   "gold": 28779.251,
-   "silver": 347.72725
+   "gold": 28759.613,
+   "silver": 344.43184
   },
   "ZAR": {
-   "gold": 2112.0812,
-   "silver": 25.519364
+   "gold": 2122.5296,
+   "silver": 25.41991
   }
  },
  "schema": 1,
